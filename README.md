@@ -11,7 +11,7 @@
 
 | Field | Details |
 |---|---|
-| **Name** | Rishi Chauhan |
+| **Name** | Rushi Chavan |
 | **Role** | Data Analyst |
 | **Education** | BCA in Data Analytics |
 | **Driver Inspiration** | Max Verstappen (#1 / #33) |
