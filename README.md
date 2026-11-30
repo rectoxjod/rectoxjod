@@ -33,9 +33,7 @@ What I'm currently working on. **[View the project →](https://github.com/recto
 
 >  | 🏎️ Full throttle | 📊 Data driven
 
-## 🧭 Log Pose (My Stats)
 
-<div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=rectoxjod&show_icons=true&bg_color=0B1437&title_color=FFD700&text_color=FFFFFF&icon_color=FF8C00" alt="GitHub stats" />
 
