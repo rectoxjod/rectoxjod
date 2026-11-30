@@ -23,12 +23,7 @@ What I'm currently working on. **[View the project →](https://github.com/recto
 
 ---
 
-## ⚓ My Favourite Crew
 
-| 👒 Monkey D. Luffy | 🔥 Portgas D. Ace | ⚔️ Roronoa Zoro |
-|:---:|:---:|:---:|
-| Captain energy | Fire spirit | Swordsman focus |
-| Chase big goals | Bring the heat | Keep training |
 
 ## 🏁 Race Mode
 
@@ -36,7 +31,7 @@ What I'm currently working on. **[View the project →](https://github.com/recto
 <img src="./f1-car.svg" alt="Animated F1-style race car" width="100%"/>
 </div>
 
-> 🦁 **Max Verstappen fan** | 🏎️ Full throttle | 📊 Data driven
+>  | 🏎️ Full throttle | 📊 Data driven
 
 ## 🧭 Log Pose (My Stats)
 
